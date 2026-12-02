@@ -3,8 +3,8 @@ import streamlit as st
 import joblib
 
 # Load trained model and TF-IDF vectorizer
-model = joblib.load("models/sentiment_model.pkl")
-vectorizer = joblib.load("models/tfidf_vectorizer.pkl")
+model = joblib.load("sentiment_model.pkl")
+vectorizer = joblib.load("tfidf_vectorizer.pkl")
 
 # Dashboard title
 st.title("RevioGuard")
